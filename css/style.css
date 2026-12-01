@@ -101,6 +101,10 @@ h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.02em;margin-bottom:40px}
 .info{margin-top:30px;font-size:1.1rem}
 .info a{color:var(--accent)}
 .info span{color:var(--muted)}
+.social{display:flex;gap:22px;flex-wrap:wrap;margin-top:14px}
+.social a{display:inline-flex;align-items:center;gap:8px;color:var(--text);font-size:.95rem;transition:color .2s}
+.social a:hover{color:var(--accent)}
+.social svg{width:22px;height:22px;fill:currentColor}
 form{display:grid;gap:18px}
 label span{display:block;font-size:.8rem;color:var(--muted);margin-bottom:6px}
 input,select,textarea{width:100%;background:var(--bg2);border:1px solid var(--line);border-radius:10px;color:var(--text);padding:13px 15px;font:300 1rem var(--f-body);transition:.2s}
