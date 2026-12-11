@@ -124,6 +124,9 @@ const dict = {
   }
 };
 
+// textos das páginas das aplicações e do catálogo (js/apps-i18n.js, gerado pelo site_build.py)
+if (window.I18N_EXTRA) Object.keys(dict).forEach(l => Object.assign(dict[l], window.I18N_EXTRA[l] || {}));
+
 // Países de língua portuguesa/espanhola para deteção automática por IP (via Cloudflare); resto do mundo cai em inglês
 const PT_COUNTRIES = ['PT', 'BR'];
 const ES_COUNTRIES = ['ES', 'MX', 'AR', 'CO', 'CL', 'PE', 'VE', 'EC', 'GT', 'CU', 'BO', 'DO', 'HN', 'PY', 'SV', 'NI', 'CR', 'PA', 'UY', 'PR', 'GQ'];
@@ -173,8 +176,8 @@ if (storedLang) {
 // nav
 const nav = document.getElementById('nav'), links = document.getElementById('links');
 addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 30), { passive: true });
-document.getElementById('burger').addEventListener('click', () => links.classList.toggle('open'));
-links.addEventListener('click', e => { if (e.target.tagName === 'A') links.classList.remove('open'); });
+document.getElementById('burger')?.addEventListener('click', () => links.classList.toggle('open'));
+if (links) links.addEventListener('click', e => { if (e.target.tagName === 'A') links.classList.remove('open'); });
 
 // reveal on scroll
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .15 });
@@ -182,7 +185,7 @@ document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
 // contact form (sent in the background via FormSubmit)
 const note = document.getElementById('note');
-document.getElementById('form').addEventListener('submit', async e => {
+document.getElementById('form')?.addEventListener('submit', async e => {
   e.preventDefault();
   const f = e.target, d = Object.fromEntries(new FormData(f)), btn = f.querySelector('button');
   note.hidden = false;
@@ -207,4 +210,4 @@ document.getElementById('form').addEventListener('submit', async e => {
   } finally { btn.disabled = false; }
 });
 
-document.getElementById('year').textContent = new Date().getFullYear();
+const yearEl = document.getElementById('year'); if (yearEl) yearEl.textContent = new Date().getFullYear();

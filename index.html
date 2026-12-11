@@ -31,7 +31,7 @@
         "applicationCategory": "DesignApplication",
         "applicationSubCategory": "SketchUp extension",
         "operatingSystem": "Windows",
-        "url": "https://arkeido.com/#software",
+        "url": "https://arkeido.com/apps/cyclops/",
         "publisher": { "@id": "https://arkeido.com/#org" },
         "offers": [
           { "@type": "Offer", "name": "Cyclops Normal", "price": "0", "priceCurrency": "EUR" },
@@ -48,28 +48,46 @@
         "applicationCategory": "DesignApplication",
         "applicationSubCategory": "SketchUp extension",
         "operatingSystem": "Windows",
-        "url": "https://arkeido.com/#software",
+        "url": "https://arkeido.com/apps/link/",
         "publisher": { "@id": "https://arkeido.com/#org" },
         "offers": { "@type": "Offer", "price": "39", "priceCurrency": "EUR" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Arkeido Exploded Axo",
+        "description": "Axonometrias explodidas no SketchUp, com linhas-guia e legendas. Grátis (beta).",
+        "applicationCategory": "DesignApplication",
+        "applicationSubCategory": "SketchUp extension",
+        "operatingSystem": "Windows",
+        "url": "https://arkeido.com/apps/exploded-axo/",
+        "publisher": { "@id": "https://arkeido.com/#org" },
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Arkeido Select by Material",
+        "description": "Seleciona tudo o que tem o mesmo material no SketchUp, mesmo dentro de grupos e componentes. Grátis.",
+        "applicationCategory": "DesignApplication",
+        "applicationSubCategory": "SketchUp extension",
+        "operatingSystem": "Windows",
+        "url": "https://arkeido.com/apps/select-by-material/",
+        "publisher": { "@id": "https://arkeido.com/#org" },
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
       }
     ]
   }
   </script>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%230b0c0e%27/%3E%3Ctext x=%2716%27 y=%2723%27 font-size=%2720%27 font-family=%27Arial%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27%23c9a46a%27%3EA%3C/text%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=13">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css?v=14">
 </head>
 <body>
 
 <header class="nav" id="nav">
-  <a href="#top" class="logo" aria-label="Arkeido">ARKEIDO</a>
+  <a href="/" class="logo" aria-label="Arkeido">ARKEIDO</a>
   <nav class="links" id="links">
-    <a href="#software" data-i18n="nav.software">Software</a>
+    <a href="/apps/" data-i18n="nav.apps">Aplicações</a>
     <a href="#precos" data-i18n="nav.pricing">Preços</a>
-    <a href="#servicos" data-i18n="nav.services">Serviços</a>
-    <a href="#portfolio" data-i18n="nav.portfolio">Portfólio</a>
+    <a href="/estudio/" data-i18n="nav.studio">Estúdio</a>
     <a href="#contacto" class="btn btn-sm" data-i18n="nav.contact">Contacto</a>
   </nav>
   <div class="lang" role="group" aria-label="Language">
@@ -80,15 +98,16 @@
 
 <main id="top">
 
-  <section class="hero">
-    <div class="hero-bg"></div>
+  <section class="hero hero-img">
+    <div class="hero-photo" style="background-image:url(/media/hero.jpg)"></div>
     <div class="container">
       <p class="eyebrow" data-i18n="hero.eyebrow">Software para arquitetura · SketchUp · Blender</p>
       <h1 data-i18n-html="hero.title">Renders de <em>Cycles</em>,<br>sem sair do SketchUp.</h1>
       <p class="lead" data-i18n="hero.lead">O Arkeido Cyclops faz imagens fotorrealistas do seu modelo SketchUp com o motor Cycles do Blender. O Arkeido Link mantém o SketchUp e o Blender sincronizados nos dois sentidos.</p>
       <div class="cta">
         <a href="#precos" class="btn" data-i18n="hero.cta1">Experimentar 15 dias grátis</a>
-        <a href="#software" class="btn btn-ghost" data-i18n="hero.cta2">Conhecer as aplicações</a>
+        <button class="btn btn-ghost" data-video="trailer" data-i18n="cta.trailer">▶ Ver o trailer</button>
+        <a href="/apps/" class="btn btn-ghost" data-i18n="home.cta3">Ver todas as aplicações</a>
       </div>
       <p class="hero-note" data-i18n="hero.note">Windows · Mac em beta</p>
     </div>
@@ -96,10 +115,12 @@
 
   <section id="software" class="section">
     <div class="container">
-      <p class="eyebrow" data-i18n="sw.eyebrow">As aplicações</p>
+      <p class="eyebrow" data-i18n="home.feat.eyebrow">Em destaque</p>
       <h2 data-i18n="sw.title">Feitas por arquitetos, para arquitetos.</h2>
-      <div class="products">
-        <article class="product reveal">
+      <div class="featured">
+        <article class="product feat reveal">
+          <a class="feat-img" href="/apps/cyclops/"><img src="/media/apps/cyclops/01_t.jpg" alt="Arkeido Cyclops" loading="lazy"></a>
+          <div class="feat-txt">
           <div class="p-head">
             <span class="p-badge" data-i18n="cy.badge">Render</span>
             <h3>Arkeido Cyclops</h3>
@@ -111,9 +132,12 @@
             <li data-i18n="cy.f3">Histórico de renders e pós-produção por câmara.</li>
             <li data-i18n="cy.f4">Apresentações interativas para o cliente percorrer no browser, com um link.</li>
           </ul>
-          <a href="#precos" class="p-more" data-i18n="cy.more">Ver preços →</a>
+          <a href="/apps/cyclops/" class="p-more" data-i18n="cta.more">Ver mais →</a>
+          </div>
         </article>
-        <article class="product reveal">
+        <article class="product feat reveal">
+          <a class="feat-img" href="/apps/link/"><img src="/media/apps/link/01_t.jpg" alt="Arkeido Link" loading="lazy"></a>
+          <div class="feat-txt">
           <div class="p-head">
             <span class="p-badge" data-i18n="lk.badge">Fluxo de trabalho</span>
             <h3>Arkeido Link</h3>
@@ -125,13 +149,44 @@
             <li data-i18n="lk.f3">UVs e câmaras mantidas entre as duas aplicações.</li>
             <li data-i18n="lk.f4">Incluído no Cyclops Plus.</li>
           </ul>
-          <a href="#precos" class="p-more" data-i18n="lk.more">Ver preços →</a>
+          <a href="/apps/link/" class="p-more" data-i18n="cta.more">Ver mais →</a>
+          </div>
         </article>
       </div>
     </div>
   </section>
 
-  <section id="precos" class="section alt">
+  <section id="novidades" class="section alt">
+    <div class="container">
+      <p class="eyebrow" data-i18n="home.new.eyebrow">Novidades</p>
+      <h2 data-i18n="home.new.title">Ferramentas grátis para o SketchUp</h2>
+      <div class="app-grid app-grid-2">
+<!-- NOVIDADES:INICIO -->
+<a class="app-card reveal" href="/apps/exploded-axo/" data-cat="tools">
+  <div class="ac-img"><img src="/media/apps/exploded-axo/01_t.jpg" alt="Arkeido Exploded Axo" loading="lazy"></div>
+  <div class="ac-body">
+    <div class="chips"><span class="chip chip-cat" data-i18n="cat.tools">Ferramentas</span><span class="chip chip-free" data-i18n="tag.free">Grátis</span><span class="chip chip-beta" data-i18n="tag.beta">Beta</span><span class="chip chip-new" data-i18n="tag.new">Novo</span></div>
+    <h3>Arkeido Exploded Axo</h3>
+    <p data-i18n="app.exploded-axo.short">Axonometrias explodidas num clique: pisos, etiquetas ou objetos afastados, com linhas-guia e legendas.</p>
+    <span class="p-more" data-i18n="cta.more">Ver mais →</span>
+  </div>
+</a>
+<a class="app-card reveal" href="/apps/select-by-material/" data-cat="tools">
+  <div class="ac-img"><img src="/media/apps/select-by-material/01_t.jpg" alt="Arkeido Select by Material" loading="lazy"></div>
+  <div class="ac-body">
+    <div class="chips"><span class="chip chip-cat" data-i18n="cat.tools">Ferramentas</span><span class="chip chip-free" data-i18n="tag.free">Grátis</span><span class="chip chip-new" data-i18n="tag.new">Novo</span></div>
+    <h3>Arkeido Select by Material</h3>
+    <p data-i18n="app.select-by-material.short">Seleciona tudo o que tem o mesmo material — mesmo dentro de grupos e componentes.</p>
+    <span class="p-more" data-i18n="cta.more">Ver mais →</span>
+  </div>
+</a>
+<!-- NOVIDADES:FIM -->
+      </div>
+      <p class="more-link"><a href="/apps/" class="p-more" data-i18n="home.all">Ver o catálogo completo →</a></p>
+    </div>
+  </section>
+
+  <section id="precos" class="section">
     <div class="container">
       <p class="eyebrow" data-i18n="pr.eyebrow">Preços</p>
       <h2 data-i18n="pr.title">Experimente 15 dias. Pague só se gostar.</h2>
@@ -174,60 +229,15 @@
       </div>
       <ul class="plan-notes">
         <li data-i18n="pr.n1">Licenças perpétuas incluem 1 ano de atualizações; depois, plano de atualizações opcional (Pro 99 €/ano, Plus 109 €/ano).</li>
-        <li data-i18n-html="pr.n3">Reembolso em 14 dias, sem perguntas. <a href="legal/reembolsos.html" data-href-en="legal/refunds.html" data-href-es="legal/devoluciones.html">Política de reembolso</a></li>
+        <li data-i18n-html="pr.n3">Reembolso em 14 dias, sem perguntas. <a href="/legal/reembolsos.html" data-href-en="/legal/refunds.html" data-href-es="/legal/devoluciones.html">Política de reembolso</a></li>
         <li data-i18n="pr.n4">Preços em euros. O IVA é calculado na compra conforme o país. Pagamentos processados pela Polar.</li>
-        <li data-i18n-html="pr.n5">Ao instalar, o Windows pode mostrar o aviso «O Windows protegeu o seu PC». <a href="instalar.html">Veja como continuar</a></li>
+        <li data-i18n-html="pr.n5">Ao instalar, o Windows pode mostrar o aviso «O Windows protegeu o seu PC». <a href="/instalar.html">Veja como continuar</a></li>
       </ul>
     </div>
   </section>
 
-  <section id="servicos" class="section">
-    <div class="container">
-      <p class="eyebrow" data-i18n="services.eyebrow">Também fazemos</p>
-      <h2 data-i18n="services.title">Serviços de estúdio</h2>
-      <div class="grid cards cards-sm">
-        <article class="card reveal">
-          <h3 data-i18n="s1.t">Arquitetura</h3>
-          <p data-i18n="s1.d">Projeto de habitação, comércio e reabilitação — do estudo prévio ao projeto de execução.</p>
-        </article>
-        <article class="card reveal">
-          <h3 data-i18n="s2.t">Modelação 3D & Renderização</h3>
-          <p data-i18n="s2.d">Imagens fotorrealistas, vídeos e walkthroughs que mostram o projeto antes de existir.</p>
-        </article>
-        <article class="card reveal">
-          <h3 data-i18n="s3.t">Desenvolvimento de Software</h3>
-          <p data-i18n="s3.d">Aplicações web, desktop e mobile à medida, das ferramentas internas a produtos completos.</p>
-        </article>
-        <article class="card reveal">
-          <h3 data-i18n="s4.t">Web Design</h3>
-          <p data-i18n="s4.d">Websites rápidos, elegantes e otimizados, com identidade visual alinhada à sua marca.</p>
-        </article>
-        <article class="card reveal">
-          <h3 data-i18n="s5.t">Publicidade &amp; Colocação de Produtos</h3>
-          <p data-i18n="s5.d">Vídeos publicitários e integração de marcas e produtos em conteúdos, do conceito à produção final.</p>
-        </article>
-      </div>
-    </div>
-  </section>
 
-  <section id="portfolio" class="section alt">
-    <div class="container">
-      <p class="eyebrow" data-i18n="port.eyebrow">Trabalho selecionado</p>
-      <h2 data-i18n="port.title">Portfólio</h2>
-      <div class="filters" id="filters">
-        <button class="active" data-filter="all" data-i18n="f.all">Todos</button>
-        <button data-filter="arq" data-i18n="f.arq">Arquitetura</button>
-        <button data-filter="3d" data-i18n="f.3d">3D</button>
-        <button data-filter="sw" data-i18n="f.sw">Software</button>
-        <button data-filter="web" data-i18n="f.web">Web</button>
-        <button data-filter="ads" data-i18n="f.ads">Publicidade &amp; Colocação de Produtos</button>
-      </div>
-      <!-- Os projetos vêm de js/projects.js e do modo de edição (abra o site com #edit) -->
-      <div class="grid work" id="work"></div>
-    </div>
-  </section>
-
-  <section id="contacto" class="section">
+  <section id="contacto" class="section alt">
     <div class="container contact">
       <div>
         <p class="eyebrow" data-i18n="contact.eyebrow">Vamos conversar</p>
@@ -272,20 +282,26 @@
   <div class="container">
     <span>© <span id="year"></span> ARKEIDO, UNIPESSOAL LDA · NIPC 519614488</span>
     <nav class="legal-links">
-      <a href="legal/termos.html" data-href-en="legal/terms.html" data-href-es="legal/terminos.html" data-i18n="ft.terms">Termos</a>
-      <a href="legal/privacidade.html" data-href-en="legal/privacy.html" data-href-es="legal/privacidad.html" data-i18n="ft.privacy">Privacidade</a>
-      <a href="legal/reembolsos.html" data-href-en="legal/refunds.html" data-href-es="legal/devoluciones.html" data-i18n="ft.refunds">Reembolsos</a>
-      <a href="legal/third-party.html" data-i18n="ft.third">Licenças de terceiros</a>
+      <a href="/legal/termos.html" data-href-en="/legal/terms.html" data-href-es="/legal/terminos.html" data-i18n="ft.terms">Termos</a>
+      <a href="/legal/privacidade.html" data-href-en="/legal/privacy.html" data-href-es="/legal/privacidad.html" data-i18n="ft.privacy">Privacidade</a>
+      <a href="/legal/reembolsos.html" data-href-en="/legal/refunds.html" data-href-es="/legal/devoluciones.html" data-i18n="ft.refunds">Reembolsos</a>
+      <a href="/legal/third-party.html" data-i18n="ft.third">Licenças de terceiros</a>
       <a href="https://www.youtube.com/@arkeidostudio" target="_blank" rel="noopener">YouTube</a>
       <a href="https://www.linkedin.com/in/arkeido" target="_blank" rel="noopener">LinkedIn</a>
     </nav>
   </div>
 </footer>
 
-<script src="js/main.js?v=13"></script>
-<script>document.write('<script src="js/projects.js?t=' + Date.now() + '"><\/script>')</script>
-<script src="js/portfolio.js?v=11"></script>
-<script src="js/editor.js?v=11"></script>
+<dialog class="lightbox" id="lb">
+  <button class="lb-x" aria-label="Fechar">×</button>
+  <button class="lb-prev" aria-label="Anterior">‹</button><button class="lb-next" aria-label="Seguinte">›</button>
+  <figure><img alt=""><div class="lb-v"></div><figcaption></figcaption></figure>
+</dialog>
+<script>// links antigos para os serviços, o portfólio e o modo de edição passaram para /estudio/
+if (/^#(servicos|portfolio|edit)$/.test(location.hash)) location.replace('/estudio/' + location.hash);</script>
+<script src="/js/apps-i18n.js?v=14"></script>
+<script src="/js/main.js?v=14"></script>
+<script src="/js/apps.js?v=14"></script>
 <!-- estatísticas (GoatCounter, sem cookies); não conta as visitas do dono (ver editor.js) -->
 <script>try { if (localStorage.getItem('skipgc') === 't') window.goatcounter = { no_onload: true }; } catch (e) {}</script>
 <script data-goatcounter="https://arkeido.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
