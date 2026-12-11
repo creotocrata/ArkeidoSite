@@ -93,6 +93,7 @@ window.I18N_EXTRA = {
 "app.select-by-material.f1": "Inside the open group or component, selects only the faces with that material.",
 "app.select-by-material.f2": "Eyedropper: click a face to pick the material; Shift adds to the selection.",
 "app.select-by-material.f3": "In the Extensions menu and the right-click menu.",
+"app.select-by-material.v0": "Metal and glass across the whole model; inside the open group, only the deck faces",
 "app.select-by-material.c0": "Metal in 30 groups and components",
 "app.select-by-material.c1": "Only the deck faces, inside the open group",
 "app.select-by-material.c2": "All the glass at once"
@@ -190,6 +191,7 @@ window.I18N_EXTRA = {
 "app.select-by-material.f1": "Dentro del grupo o componente abierto, selecciona solo las caras de ese material.",
 "app.select-by-material.f2": "Cuentagotas: haga clic en una cara para elegir el material; Shift añade a la selección.",
 "app.select-by-material.f3": "En el menú Extensions y en el menú del botón derecho.",
+"app.select-by-material.v0": "Metal y vidrio en todo el modelo; dentro del grupo abierto, solo las caras del deck",
 "app.select-by-material.c0": "Metal en 30 grupos y componentes",
 "app.select-by-material.c1": "Solo las caras del deck, dentro del grupo abierto",
 "app.select-by-material.c2": "Todo el vidrio de una vez"
@@ -287,6 +289,7 @@ window.I18N_EXTRA = {
 "app.select-by-material.f1": "Dentro do grupo ou componente aberto, seleciona só as faces desse material.",
 "app.select-by-material.f2": "Conta-gotas: clique numa face para escolher o material; Shift junta à seleção.",
 "app.select-by-material.f3": "No menu Extensions e no menu do botão direito.",
+"app.select-by-material.v0": "Metal e vidro em todo o modelo; dentro do grupo aberto, só as faces do deck",
 "app.select-by-material.c0": "Metal em 30 grupos e componentes",
 "app.select-by-material.c1": "Só as faces do deck, dentro do grupo aberto",
 "app.select-by-material.c2": "Todo o vidro de uma vez"
