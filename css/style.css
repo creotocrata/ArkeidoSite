@@ -366,6 +366,15 @@ button.btn{font-family:var(--f-body)}
 .get p{margin-bottom:10px}
 .get-ver{color:var(--accent);font-size:.9rem}
 
+.ver{color:var(--muted);font-size:.92rem;margin:0 0 6px}
+.ver strong{color:var(--text);font-weight:600}
+.ver a{color:var(--accent)}
+.ver-next strong{color:#b9a7e8}
+.ver + .lead{margin-top:18px}
+.news-list{list-style:none;max-width:760px}
+.news-list li{border-top:1px solid var(--line);padding:16px 0}
+#novidades{scroll-margin-top:60px}
+
 .lightbox{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100vh;color:var(--text)}
 .lightbox::backdrop{background:rgba(5,6,8,.92)}
 .lightbox[open]{display:flex;align-items:center;justify-content:center}
