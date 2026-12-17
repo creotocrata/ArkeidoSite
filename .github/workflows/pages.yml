@@ -28,5 +28,8 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: .
+      # O GitHub às vezes demora a mostrar o pacote acabado de enviar e o passo seguinte falha
+      # (github.com/actions/deploy-pages/issues/458). A espera evita-o.
+      - run: sleep 60
       - id: deployment
         uses: actions/deploy-pages@v5
