@@ -32,6 +32,31 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://arkeido.com/apps/sweep-polyquads/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://arkeido.com/apps/curve-trim/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://arkeido.com/apps/roof-tiles/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://arkeido.com/apps/mesh-fill/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://arkeido.com/apps/leaf-atlas/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://arkeido.com/estudio/</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.5</priority>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arkeido Sweep PolyQuads — Arkeido</title>
+  <meta name="description" content="Superfícies ao longo de um caminho com vários perfis, em quads limpos. Para arcos, molduras e peças para máquina.">
+  <link rel="canonical" href="https://arkeido.com/apps/sweep-polyquads/">
+  <meta name="theme-color" content="#0b0c0e">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Arkeido Sweep PolyQuads — Arkeido">
+  <meta property="og:description" content="Superfícies ao longo de um caminho com vários perfis, em quads limpos. Para arcos, molduras e peças para máquina.">
+  <meta property="og:url" content="https://arkeido.com/apps/sweep-polyquads/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css?v=19">
+</head>
+<body>
+<header class="nav" id="nav">
+  <a href="/" class="logo" aria-label="Arkeido">ARKEIDO</a>
+  <nav class="links" id="links">
+    <a href="/" class="nav-home" aria-label="Início" title="Início"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg></a>
+    <a href="/apps/" data-i18n="nav.apps">Aplicações</a>
+    <a href="/#precos" data-i18n="nav.pricing">Preços</a>
+    <a href="/estudio/" data-i18n="nav.studio">Estúdio</a>
+    <a href="/#contacto" class="btn btn-sm" data-i18n="nav.contact">Contacto</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language">
+    <button data-lang="pt" class="active">PT</button><button data-lang="es">ES</button><button data-lang="en">EN</button>
+  </div>
+  <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+</header>
+
+<main>
+  <section class="app-hero page-top">
+    <div class="container app-hero-grid">
+      <div>
+        <a href="/apps/" class="back"><span data-i18n="app.back">← Todas as aplicações</span></a>
+        <div class="chips"><span class="chip chip-cat" data-i18n="cat.blender">Blender</span><span class="chip chip-price">15 €</span><span class="chip chip-new" data-i18n="tag.new">Novo</span></div>
+        <h1 class="h-page">Arkeido Sweep PolyQuads</h1>
+        <p class="lead" data-i18n="app.sweep-polyquads.lead">Desenhe o caminho e os perfis como curvas. O Sweep PolyQuads passa a superfície por todos eles, com uma grelha de quads regular, e refá-la quando muda uma curva. Depois divide-a em peças e exporta para IGES.</p>
+        <div class="cta"><a href="https://buy.polar.sh/polar_cl_BOrWVBwfPlPfFa0PuWvjooQ194fxekXkL18ij1HS9TF" class="btn"><span data-i18n="cta.buy">Comprar</span> · 15 €</a></div>
+      </div>
+      <a class="app-cover g-item" href="/media/apps/sweep-polyquads/01.jpg" data-cap="app.sweep-polyquads.c0"><img src="/media/apps/sweep-polyquads/01.jpg" alt="Arkeido Sweep PolyQuads"></a>
+    </div>
+  </section>
+  <section class="section alt">
+    <div class="container">
+      <h2 data-i18n="app.features">O que faz</h2>
+      <ul class="feat-list">
+<li><span data-i18n="app.sweep-polyquads.f0">Vários perfis diferentes no mesmo caminho, cada um na posição que escolher.</span></li>
+<li><span data-i18n="app.sweep-polyquads.f1">Malha só de quads, com o número de divisões que quiser em cada sentido.</span></li>
+<li><span data-i18n="app.sweep-polyquads.f2">Tire uma secção de qualquer ponto e transforme-a num novo perfil.</span></li>
+<li><span data-i18n="app.sweep-polyquads.f3">Arcos simétricos: edite um lado e o outro acompanha.</span></li>
+<li><span data-i18n="app.sweep-polyquads.f4">Divide o arco em aduelas, cortadas nos perfis, com a espessura e a junta em milímetros.</span></li>
+<li><span data-i18n="app.sweep-polyquads.f5">Exporta curvas, superfícies NURBS e grelhas de quads para IGES.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 data-i18n="app.gallery">Imagens</h2>
+      <div class="gallery">
+<a class="g-item" href="/media/apps/sweep-polyquads/01.jpg" data-cap="app.sweep-polyquads.c0"><img src="/media/apps/sweep-polyquads/01_t.jpg" alt="Arco dividido em peças, com junta" loading="lazy"><span class="g-cap" data-i18n="app.sweep-polyquads.c0">Arco dividido em peças, com junta</span></a>
+<a class="g-item" href="/media/apps/sweep-polyquads/02.jpg" data-cap="app.sweep-polyquads.c1"><img src="/media/apps/sweep-polyquads/02_t.jpg" alt="A superfície e a lista de perfis no caminho" loading="lazy"><span class="g-cap" data-i18n="app.sweep-polyquads.c1">A superfície e a lista de perfis no caminho</span></a>
+<a class="g-item" href="/media/apps/sweep-polyquads/03.jpg" data-cap="app.sweep-polyquads.c2"><img src="/media/apps/sweep-polyquads/03_t.jpg" alt="Secções em qualquer ponto da superfície" loading="lazy"><span class="g-cap" data-i18n="app.sweep-polyquads.c2">Secções em qualquer ponto da superfície</span></a>
+<a class="g-item" href="/media/apps/sweep-polyquads/04.jpg" data-cap="app.sweep-polyquads.c3"><img src="/media/apps/sweep-polyquads/04_t.jpg" alt="As peças, cortadas nos perfis" loading="lazy"><span class="g-cap" data-i18n="app.sweep-polyquads.c3">As peças, cortadas nos perfis</span></a>
+      </div>
+    </div>
+  </section>
+  <section class="section alt">
+    <div class="container get">
+      <h2 data-i18n="app.get">Instalar</h2>
+      <p class="get-ver">15 € · <span data-i18n="app.bl.req">Blender 4.5 a 5.3 · Windows · interface em inglês</span></p><p data-i18n="app.bl.once">Pagamento único, sem subscrição. Recebe o ficheiro .zip e a sua chave de licença.</p><p data-i18n="app.bl.install">Como instalar: no Blender, Edit › Preferences › Get Extensions, abra o menu no canto superior direito, escolha Install from Disk e indique o ficheiro .zip. O painel aparece na barra lateral (tecla N), no separador Arkeido.</p><p class="muted" data-i18n="app.bl.gpl">Código aberto, com licença GPL 3: a chave regista a sua cópia e não bloqueia nenhuma função. Funciona sem internet.</p>
+      <div class="cta"><a href="https://buy.polar.sh/polar_cl_BOrWVBwfPlPfFa0PuWvjooQ194fxekXkL18ij1HS9TF" class="btn"><span data-i18n="cta.buy">Comprar</span> · 15 €</a></div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <h2 data-i18n="app.other">Outras aplicações</h2>
+      <div class="app-grid">
+<a class="app-card reveal" href="/apps/curve-trim/" data-cat="blender">
+  <div class="ac-img"><img src="/media/apps/curve-trim/01_t.jpg" alt="Arkeido Curve Trim" loading="lazy"></div>
+  <div class="ac-body">
+    <div class="chips"><span class="chip chip-cat" data-i18n="cat.blender">Blender</span><span class="chip chip-price">7 €</span><span class="chip chip-new" data-i18n="tag.new">Novo</span></div>
+    <h3>Arkeido Curve Trim</h3>
+    <p data-i18n="app.curve-trim.short">Cortar, prolongar, juntar e fazer offset de curvas Bezier, sem lhes mudar a forma.</p>
+    <span class="p-more" data-i18n="cta.more">Ver mais →</span>
+  </div>
+</a>
+<a class="app-card reveal" href="/apps/leaf-atlas/" data-cat="blender">
+  <div class="ac-img"><img src="/media/apps/leaf-atlas/01_t.jpg" alt="Arkeido Leaf Atlas" loading="lazy"></div>
+  <div class="ac-body">
+    <div class="chips"><span class="chip chip-cat" data-i18n="cat.blender">Blender</span><span class="chip chip-price">5 €</span><span class="chip chip-new" data-i18n="tag.new">Novo</span></div>
+    <h3>Arkeido Leaf Atlas</h3>
+    <p data-i18n="app.leaf-atlas.short">Dá a cada folha de uma árvore uma imagem diferente da mesma textura, para a copa não se repetir.</p>
+    <span class="p-more" data-i18n="cta.more">Ver mais →</span>
+  </div>
+</a>
+<a class="app-card reveal" href="/apps/roof-tiles/" data-cat="blender">
+  <div class="ac-img"><img src="/media/apps/roof-tiles/01_t.jpg" alt="Arkeido Roof Tiles" loading="lazy"></div>
+  <div class="ac-body">
+    <div class="chips"><span class="chip chip-cat" data-i18n="cat.blender">Blender</span><span class="chip chip-alpha" data-i18n="tag.alpha">Alpha</span></div>
+    <h3>Arkeido Roof Tiles</h3>
+    <p data-i18n="app.roof-tiles.short">Coberturas de telha a partir de um plano: telha, contra-telha e beiral colocados por si.</p>
+    <span class="p-more" data-i18n="cta.more">Ver mais →</span>
+  </div>
+</a>
+<a class="app-card reveal" href="/apps/mesh-fill/" data-cat="blender">
+  <div class="ac-img"><img src="/media/apps/mesh-fill/01_t.jpg" alt="Arkeido Mesh Fill" loading="lazy"></div>
+  <div class="ac-body">
+    <div class="chips"><span class="chip chip-cat" data-i18n="cat.blender">Blender</span><span class="chip chip-alpha" data-i18n="tag.alpha">Alpha</span></div>
+    <h3>Arkeido Mesh Fill</h3>
+    <p data-i18n="app.mesh-fill.short">Preenche contornos com uma malha de quads: grelha para formas largas, fita para tiras e caminhos.</p>
+    <span class="p-more" data-i18n="cta.more">Ver mais →</span>
+  </div>
+</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="container">
+    <span>© <span id="year"></span> ARKEIDO, UNIPESSOAL LDA · NIPC 519614488</span>
+    <nav class="legal-links">
+      <a href="/legal/termos.html" data-href-en="/legal/terms.html" data-href-es="/legal/terminos.html" data-i18n="ft.terms">Termos</a>
+      <a href="/legal/privacidade.html" data-href-en="/legal/privacy.html" data-href-es="/legal/privacidad.html" data-i18n="ft.privacy">Privacidade</a>
+      <a href="/legal/reembolsos.html" data-href-en="/legal/refunds.html" data-href-es="/legal/devoluciones.html" data-i18n="ft.refunds">Reembolsos</a>
+      <a href="/legal/third-party.html" data-i18n="ft.third">Licenças de terceiros</a>
+      <a href="https://www.youtube.com/@arkeidostudio" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.linkedin.com/in/arkeido" target="_blank" rel="noopener">LinkedIn</a>
+    </nav>
+  </div>
+</footer>
+<dialog class="lightbox" id="lb">
+  <button class="lb-x" aria-label="Fechar">×</button>
+  <button class="lb-prev" aria-label="Anterior">‹</button><button class="lb-next" aria-label="Seguinte">›</button>
+  <figure><img alt=""><div class="lb-v"></div><figcaption></figcaption></figure>
+</dialog>
+<script src="/js/apps-i18n.js?v=19"></script>
+<script src="/js/main.js?v=19"></script>
+<script src="/js/apps.js?v=19"></script>
+<!-- estatísticas (GoatCounter, sem cookies) -->
+<script>try { if (localStorage.getItem('skipgc') === 't') window.goatcounter = { no_onload: true }; } catch (e) {}</script>
+<script data-goatcounter="https://arkeido.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
