@@ -146,6 +146,9 @@ function detectLangByCountry() {
     .then(t => countryToLang((t.match(/loc=([A-Z]{2})/) || [])[1]));
 }
 
+// faixa de desconto: sai sozinha no dia a seguir ao fim
+document.querySelectorAll('[data-until]').forEach(el => { if (new Date() > new Date(el.dataset.until + 'T23:59:59')) el.remove(); });
+
 let lang = 'pt';
 let storedLang = null;
 try { storedLang = localStorage.getItem('lang'); } catch (e) {}

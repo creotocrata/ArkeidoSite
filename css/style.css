@@ -272,6 +272,9 @@ body.editing .item{outline:1px dashed var(--accent);outline-offset:-1px}
 .alt-prices b{color:var(--text);font-weight:500}
 .plan-d{color:var(--muted);font-size:.9rem;flex:1}
 .plan .btn{text-align:center;padding:11px 20px;font-size:.9rem}
+.promo{border:1px solid var(--accent);border-radius:14px;padding:16px 20px;margin:24px 0 30px;background:rgba(201,164,106,.08);max-width:760px}
+.promo-code{display:inline-block;color:#111;background:var(--accent);border-radius:6px;padding:1px 10px;letter-spacing:.06em;white-space:nowrap;user-select:all}
+.promo .promo-d{color:var(--muted);font-size:.85rem;margin-top:6px}
 .plan-notes{list-style:none;margin-top:30px;display:grid;gap:6px;color:var(--muted);font-size:.85rem}
 .plan-notes a{color:var(--accent)}
 
